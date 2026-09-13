@@ -1,0 +1,4 @@
+interface:
+  display_name: "Think Like Marc"
+  short_description: "Apply an evidence-tested Andreessen lens"
+  default_prompt: "Use $think-like-marc to analyze this idea, surface the strongest contrarian thesis, and make testable predictions."
