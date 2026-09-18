@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Ads"
+  short_description: "Write persuasive ad copy and complete video scripts"
+  default_prompt: "Use $write-ads to turn this angle, product evidence, and offer into a refined ad with a clear next step."

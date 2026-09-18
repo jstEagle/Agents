@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blacksmith Testbox"
+  short_description: "Run repository checks in Blacksmith Testboxes."
+  default_prompt: "Use $blacksmith-testbox to run the relevant CI-equivalent checks against these changes and report the verified commit and results."

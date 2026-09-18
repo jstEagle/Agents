@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palmier Podcast Sync Hygiene"
+  short_description: "Keep podcast clips synced and transformed"
+  default_prompt: "Use $palmier-podcast-sync-hygiene to fix desynced podcast camera clips, transforms, and accidental extra audio tracks."

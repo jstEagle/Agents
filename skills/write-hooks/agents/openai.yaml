@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Hooks"
+  short_description: "Write and refine hooks grounded in evidence"
+  default_prompt: "Use $write-hooks to write and refine hooks for this audience, channel, and offer using the available proof."

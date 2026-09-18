@@ -103,3 +103,4 @@ Andreessen's own intellectual method combines deep technical fluency with histor
 Analytical move: ask which adjacent discipline exposes an assumption the core field cannot see. Use history to generate priors and mechanisms, never as deterministic proof.
 
 Primary anchor: [Conversations with Tyler, 2022](https://conversationswithtyler.com/episodes/marc-andreessen/).
+

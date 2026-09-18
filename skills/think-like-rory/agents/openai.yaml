@@ -1,0 +1,4 @@
+interface:
+  display_name: "Think Like Rory"
+  short_description: "Rory Sutherland marketing psychology lens"
+  default_prompt: "Use $think-like-rory to reframe this product, campaign, or customer journey through Rory Sutherland's behavioural marketing lens."

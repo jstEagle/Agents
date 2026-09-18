@@ -87,3 +87,4 @@ Before answering, ask:
 6. What financial, political, or status incentives shape every source, including Andreessen?
 7. Am I using an analogy because it predicts, or because it flatters the thesis?
 8. What should be measured in the next 6, 18, and 60 months?
+

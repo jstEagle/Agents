@@ -1,0 +1,24 @@
+{
+  "id": "connected-work",
+  "audienceHypothesis": "Teams whose documents, tasks, and project context are spread across tools; an unvalidated targeting hypothesis.",
+  "promise": "Bring team knowledge and work together in Wyatt.",
+  "offer": "No promotional offer",
+  "landingUrl": "https://www.wyattworks.ai/",
+  "landingMessage": "Ask questions, create documents, and move projects forward across your team's docs, tasks, meetings, and knowledge.",
+  "activationEvent": "Proposed: first useful answer grounded in the team's own content; instrumentation to verify.",
+  "evidence": [
+    {"id": "hero", "claim": "Ask questions, create documents, and move projects forward across team docs, tasks, meetings, and knowledge.", "source": "wyatt/web/components/landing/Hero.tsx:165; inspected 2026-09-07; public marketing copy, not a performance measurement"},
+    {"id": "editor", "claim": "Capture ideas, build wikis, and organize knowledge with collaborative rich block editing.", "source": "wyatt/web/components/landing/Features.tsx:13; inspected 2026-09-07"}
+  ],
+  "eyebrow": "THE AI WORKSPACE",
+  "support": "Ask questions. Create documents. Move projects forward.",
+  "cta": "Explore Wyatt",
+  "outcomes": ["Ask about your team's work", "Create documents together", "Keep knowledge connected"],
+  "angles": [
+    {"id": "together", "headline": "Your work.\nAll together.", "evidenceIds": ["hero", "editor"]},
+    {"id": "context", "headline": "Give your ideas\na shared home.", "evidenceIds": ["editor"]},
+    {"id": "momentum", "headline": "Move work\nforward.", "evidenceIds": ["hero"]}
+  ],
+  "layouts": ["editorial", "split", "outcomes"],
+  "formats": ["square", "portrait", "story"]
+}

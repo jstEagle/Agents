@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn High-Value Connections"
+  short_description: "Build a high-value LinkedIn network safely"
+  default_prompt: "Use $linkedin-high-value-connections to find and connect with LinkedIn profiles using my targeting criteria and requested count."

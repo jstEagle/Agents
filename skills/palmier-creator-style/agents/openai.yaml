@@ -1,0 +1,6 @@
+interface:
+  display_name: "Palmier Creator Style"
+  short_description: "Clean documentary edits with bold type and subtle sound"
+  default_prompt: "Use $palmier-creator-style to edit my footage in the SaaSathon video's clean creator style while preserving my message."
+policy:
+  allow_implicit_invocation: true

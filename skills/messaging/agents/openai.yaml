@@ -1,0 +1,6 @@
+interface:
+  display_name: "Messaging"
+  short_description: "Brief, thoughtful messages that are easy to scan"
+  default_prompt: "Use $messaging to make this reply brief, casual, and easy to scan."
+policy:
+  allow_implicit_invocation: true

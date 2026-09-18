@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Like Justus"
+  short_description: "Write messages and documents in Justus’s voice"
+  default_prompt: "Use $write-like-justus to write or revise this text in my voice for the intended audience."

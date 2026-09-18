@@ -1,4 +1,4 @@
 interface:
   display_name: "Brand"
-  short_description: "Visual brand systems for product UI"
-  default_prompt: "Use $brand to create a compact visual brand system for this product."
+  short_description: "Create practical visual brand systems"
+  default_prompt: "Use $brand to define a distinctive visual brand system for this product."

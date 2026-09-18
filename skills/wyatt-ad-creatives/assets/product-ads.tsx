@@ -1,0 +1,5 @@
+import React from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import {Button} from '@wyatt/components/ui/button';
+import {WyattWordmark} from '@wyatt/components/brand/WyattWordmark';
+export function renderAd(c:any){return renderToStaticMarkup(<article className={`ad family-${c.layout} product-${c.product}`}><header><WyattWordmark width={110} height={26}/></header><div className="copy"><h1>{c.headline.split('\n').map((s:string,i:number)=><React.Fragment key={i}>{i>0&&<br/>}{s}</React.Fragment>)}</h1><p className="support">{c.support}</p><Button className="h-11 rounded-[12px] bg-[#161616] px-6 text-sm font-medium text-white gap-3">Connect your AI<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></Button></div><section className="visual"><img src={c.screenshot} alt={c.product==='notes'?'Wyatt example meeting notes with discussion and action items':'Wyatt example project brief with objective and timeline'}/></section><footer><span>Your knowledge, in Wyatt.</span><span>wyattworks.ai</span></footer></article>)}

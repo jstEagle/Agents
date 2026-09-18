@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct Ad Creative"
+  short_description: "Turn ad arguments into executable creative treatments"
+  default_prompt: "Use $direct-ad-creative to turn this ad angle, copy, and available assets into a refined creative treatment and production brief."

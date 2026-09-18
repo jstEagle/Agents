@@ -71,3 +71,4 @@ For any current analysis:
 ## Conflict-of-interest rule
 
 a16z's own disclosures say its personnel's opinions can change, some third-party information is not independently verified, and the firm or its funds may have financial interests in discussed companies or crypto assets. Treat those disclosures as part of the source, not boilerplate to ignore. They require corroboration; they do not automatically invalidate the reasoning.
+

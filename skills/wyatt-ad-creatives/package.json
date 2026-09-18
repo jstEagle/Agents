@@ -1,0 +1,7 @@
+{
+  "name": "wyatt-ad-creatives",
+  "private": true,
+  "type": "module",
+  "scripts": {"render": "node scripts/render.mjs", "test": "node --test scripts/render.test.mjs"},
+  "dependencies": {"fontkit": "2.0.4", "@resvg/resvg-js": "2.6.2", "sharp": "0.34.5"}
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Ad Angles"
+  short_description: "Find distinct, evidence-led reasons to buy"
+  default_prompt: "Use $find-ad-angles to find three distinct advertising angles for this product, audience, and available proof."

@@ -98,3 +98,4 @@ The resulting skill therefore:
 ## Canonical evidence map
 
 For the full claim-source table, use `research-method.md`. For chronological discovery, use `corpus-2021-2026.md`. The strongest single anchors are the [Techno-Optimist Manifesto](https://a16z.com/the-techno-optimist-manifesto/), [Why AI Will Save the World](https://a16z.com/ai-will-save-the-world/), [The Little Tech Agenda](https://a16z.com/the-little-tech-agenda/), the [Dwarkesh interview](https://www.dwarkesh.com/p/marc-andreessen), both [Conversations with Tyler interviews](https://conversationswithtyler.com/episodes/marc-andreessen-2/), and the official [a16z author archive](https://a16z.com/author/marc-andreessen/).
+

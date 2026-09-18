@@ -104,3 +104,4 @@ Use only when the user explicitly asks to apply the lens to their work or life.
 6. Preserve option value while committing to one determinate next experiment.
 
 Do not imitate Andreessen's personal media diet, politics, exercise, or risk tolerance as universal advice.
+

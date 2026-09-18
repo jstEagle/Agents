@@ -1,0 +1,263 @@
+{
+  "id": "ai-knowledge-base-v3",
+  "audienceHypothesis": "People already using an AI assistant who need it to find context in their own or their team's work. Unvalidated targeting hypothesis.",
+  "promise": "Wyatt is the searchable knowledge base for your connected AI assistant.",
+  "offer": "No promotional offer",
+  "landingUrl": "https://www.wyattworks.ai/knowledge-base",
+  "landingMessage": "Give your AI a knowledge base: connect it to your Wyatt docs, notes, and tasks.",
+  "activationEvent": "Proposed: first successful assistant search/read of user-owned Wyatt content; verify instrumentation before launch.",
+  "evidence": [
+    {
+      "id": "knowledge-base",
+      "claim": "Wyatt stores team docs, notes and tasks; a connected assistant can search and read the workspace.",
+      "source": "wyatt/web/lib/marketing/knowledge-base-landing.ts: generic hero, steps, access FAQ; source reviewed 2026-09-07, live release not verified."
+    },
+    {
+      "id": "connection",
+      "claim": "Users approve a compatible assistant connection in the browser; the assistant can search/read their workspace.",
+      "source": "wyatt/web/components/marketing/KnowledgeBaseLandingPage.tsx: ConnectorInstall description; source reviewed 2026-09-07."
+    }
+  ],
+  "creatives": [
+    {
+      "id": "kb-v3-knowledge-connect",
+      "name": "Your AI needs your knowledge.",
+      "headline": "Your AI needs\nyour knowledge.",
+      "support": "Give your assistant a searchable home for your docs, notes, and tasks.",
+      "question": "What did we decide about the launch?",
+      "layout": "connect",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-knowledge-benefits",
+      "name": "Your AI needs your knowledge.",
+      "headline": "Your AI needs\nyour knowledge.",
+      "support": "Give your assistant a searchable home for your docs, notes, and tasks.",
+      "question": "What did we decide about the launch?",
+      "layout": "benefits",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-knowledge-contrast",
+      "name": "Your AI needs your knowledge.",
+      "headline": "Your AI needs\nyour knowledge.",
+      "support": "Give your assistant a searchable home for your docs, notes, and tasks.",
+      "question": "What did we decide about the launch?",
+      "layout": "contrast",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-knowledge-question",
+      "name": "Your AI needs your knowledge.",
+      "headline": "Your AI needs\nyour knowledge.",
+      "support": "Give your assistant a searchable home for your docs, notes, and tasks.",
+      "question": "What did we decide about the launch?",
+      "layout": "question",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-pasting-connect",
+      "name": "Less pasting. More asking.",
+      "headline": "Less pasting.\nMore asking.",
+      "support": "Connect Wyatt so your assistant can search your work when it needs context.",
+      "question": "What is the latest project update?",
+      "layout": "connect",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-pasting-benefits",
+      "name": "Less pasting. More asking.",
+      "headline": "Less pasting.\nMore asking.",
+      "support": "Connect Wyatt so your assistant can search your work when it needs context.",
+      "question": "What is the latest project update?",
+      "layout": "benefits",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-pasting-contrast",
+      "name": "Less pasting. More asking.",
+      "headline": "Less pasting.\nMore asking.",
+      "support": "Connect Wyatt so your assistant can search your work when it needs context.",
+      "question": "What is the latest project update?",
+      "layout": "contrast",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-pasting-question",
+      "name": "Less pasting. More asking.",
+      "headline": "Less pasting.\nMore asking.",
+      "support": "Connect Wyatt so your assistant can search your work when it needs context.",
+      "question": "What is the latest project update?",
+      "layout": "question",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-team-connect",
+      "name": "Your team\u2019s work. Your AI\u2019s context.",
+      "headline": "Your team\u2019s work.\nYour AI\u2019s context.",
+      "support": "Bring shared knowledge into Wyatt. Let your connected assistant search it.",
+      "question": "What are the next steps for this project?",
+      "layout": "connect",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-team-benefits",
+      "name": "Your team\u2019s work. Your AI\u2019s context.",
+      "headline": "Your team\u2019s work.\nYour AI\u2019s context.",
+      "support": "Bring shared knowledge into Wyatt. Let your connected assistant search it.",
+      "question": "What are the next steps for this project?",
+      "layout": "benefits",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-team-contrast",
+      "name": "Your team\u2019s work. Your AI\u2019s context.",
+      "headline": "Your team\u2019s work.\nYour AI\u2019s context.",
+      "support": "Bring shared knowledge into Wyatt. Let your connected assistant search it.",
+      "question": "What are the next steps for this project?",
+      "layout": "contrast",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-team-question",
+      "name": "Your team\u2019s work. Your AI\u2019s context.",
+      "headline": "Your team\u2019s work.\nYour AI\u2019s context.",
+      "support": "Bring shared knowledge into Wyatt. Let your connected assistant search it.",
+      "question": "What are the next steps for this project?",
+      "layout": "question",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-choice-connect",
+      "name": "Keep your AI. Add your knowledge.",
+      "headline": "Keep your AI.\nAdd your knowledge.",
+      "support": "Connect your compatible assistant to the knowledge in your Wyatt workspace.",
+      "question": "Where is our onboarding guide?",
+      "layout": "connect",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-choice-benefits",
+      "name": "Keep your AI. Add your knowledge.",
+      "headline": "Keep your AI.\nAdd your knowledge.",
+      "support": "Connect your compatible assistant to the knowledge in your Wyatt workspace.",
+      "question": "Where is our onboarding guide?",
+      "layout": "benefits",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-choice-contrast",
+      "name": "Keep your AI. Add your knowledge.",
+      "headline": "Keep your AI.\nAdd your knowledge.",
+      "support": "Connect your compatible assistant to the knowledge in your Wyatt workspace.",
+      "question": "Where is our onboarding guide?",
+      "layout": "contrast",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-choice-question",
+      "name": "Keep your AI. Add your knowledge.",
+      "headline": "Keep your AI.\nAdd your knowledge.",
+      "support": "Connect your compatible assistant to the knowledge in your Wyatt workspace.",
+      "question": "Where is our onboarding guide?",
+      "layout": "question",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-questions-connect",
+      "name": "Ask about your own work.",
+      "headline": "Ask about\nyour own work.",
+      "support": "Give your connected assistant docs, notes, and tasks to draw on.",
+      "question": "What did we agree in our team notes?",
+      "layout": "connect",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-questions-benefits",
+      "name": "Ask about your own work.",
+      "headline": "Ask about\nyour own work.",
+      "support": "Give your connected assistant docs, notes, and tasks to draw on.",
+      "question": "What did we agree in our team notes?",
+      "layout": "benefits",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-questions-contrast",
+      "name": "Ask about your own work.",
+      "headline": "Ask about\nyour own work.",
+      "support": "Give your connected assistant docs, notes, and tasks to draw on.",
+      "question": "What did we agree in our team notes?",
+      "layout": "contrast",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    },
+    {
+      "id": "kb-v3-questions-question",
+      "name": "Ask about your own work.",
+      "headline": "Ask about\nyour own work.",
+      "support": "Give your connected assistant docs, notes, and tasks to draw on.",
+      "question": "What did we agree in our team notes?",
+      "layout": "question",
+      "evidenceIds": [
+        "knowledge-base",
+        "connection"
+      ]
+    }
+  ]
+}

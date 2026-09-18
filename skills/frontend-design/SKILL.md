@@ -1,60 +1,22 @@
 ---
 name: frontend-design
-description: Create distinctive, production-grade frontend interfaces with high design quality. Use when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.
+description: "Design and implement polished web interfaces that fit the product, brand, and user workflow. Use for substantive frontend creation or visual refinement, not every small UI code edit."
 ---
 
 # Frontend Design
 
-Create distinctive, production-grade frontend interfaces. Implement real working code with exceptional attention to aesthetic details and creative choices.
+Build a working interface with clear hierarchy and a visual direction suited to the product. Start with the user's workflow, existing design system, requested aesthetic, and real content.
 
-## Design Thinking
+Choose the few design decisions that make the interface coherent: layout, density, typography, color, spacing, and interaction. Preserve an established brand unless redesign is requested. A restrained interface can be distinctive through proportion, alignment, and detail; it does not need decoration or an unfamiliar typeface.
 
-Before coding, understand the context and commit to a BOLD aesthetic direction:
+- Use existing components and tokens where they fit. Avoid replacing them merely to impose a new style.
+- Make the primary action and information order obvious. Prefer one coherent surface over unnecessary cards, panels, or nested containers.
+- Choose legible type with appropriate weight, line length, and scale. Existing Inter, system fonts, or other brand fonts are valid choices.
+- Use a focused palette with accessible text, control, focus, and semantic states.
+- Give loading, empty, error, disabled, and success states intentional behavior.
+- Use motion when it explains change or improves interaction. Respect reduced motion; do not add animation libraries for incidental effects.
+- Use imagery and texture only when they serve the concept. Avoid generic gradients, decorative blobs, and repeated template layouts.
 
-- **Purpose**: What problem does this interface solve? Who uses it?
-- **Tone**: Pick a strong direction: brutally minimal, maximalist chaos, retro-futuristic, organic/natural, luxury/refined, playful/toy-like, editorial/magazine, brutalist/raw, art deco/geometric, soft/pastel, industrial/utilitarian, etc. Use these for inspiration but design one true to the aesthetic.
-- **Constraints**: Technical requirements (framework, performance, accessibility).
-- **Differentiation**: What makes this UNFORGETTABLE? What's the one thing someone will remember?
+Implement with the project's framework and keep complexity proportional to the design. Verify the important interaction, keyboard access, responsive layout, and content extremes. Follow the user's browser and tab-claim rules for visual checks; if those checks are unavailable, state the specific verification gap.
 
-**CRITICAL**: Choose a clear conceptual direction and execute with precision. Bold maximalism and refined minimalism both work — the key is intentionality, not intensity.
-
-Then implement working code (HTML/CSS/JS, React, Vue, etc.) that is:
-
-- Production-grade and functional
-- Visually striking and memorable
-- Cohesive with a clear aesthetic point-of-view
-- Meticulously refined in every detail
-
-## Typography
-
-Choose fonts that are beautiful, unique, and interesting. Avoid generic fonts like Arial, Inter, Roboto, and system fonts. Opt for distinctive choices that elevate aesthetics — unexpected, characterful font choices. Pair a distinctive display font with a refined body font.
-
-## Color & Theme
-
-Commit to a cohesive aesthetic. Use CSS variables for consistency. Dominant colors with sharp accents outperform timid, evenly-distributed palettes.
-
-## Motion
-
-Use animations for effects and micro-interactions. Prioritize CSS-only solutions for HTML. Use Motion library for React when available. Focus on high-impact moments: one well-orchestrated page load with staggered reveals (`animation-delay`) creates more delight than scattered micro-interactions. Use scroll-triggering and hover states that surprise.
-
-## Spatial Composition
-
-Unexpected layouts. Asymmetry. Overlap. Diagonal flow. Grid-breaking elements. Generous negative space OR controlled density.
-
-## Backgrounds & Visual Details
-
-Create atmosphere and depth rather than defaulting to solid colors. Add contextual effects and textures matching the overall aesthetic: gradient meshes, noise textures, geometric patterns, layered transparencies, dramatic shadows, decorative borders, custom cursors, grain overlays.
-
-## Anti-Patterns (NEVER)
-
-- Overused font families (Inter, Roboto, Arial, system fonts)
-- Cliched color schemes (purple gradients on white backgrounds)
-- Predictable layouts and component patterns
-- Cookie-cutter design lacking context-specific character
-- Converging on the same "safe" choices (e.g. Space Grotesk) across generations
-
-## Execution Principle
-
-Match implementation complexity to the aesthetic vision. Maximalist designs need elaborate code with extensive animations and effects. Minimalist or refined designs need restraint, precision, and careful attention to spacing, typography, and subtle details. Elegance comes from executing the vision well.
-
-Interpret creatively and make unexpected choices. No two designs should be the same. Vary between light and dark themes, different fonts, different aesthetics. Commit fully to a distinctive vision.
+Deliver the working result and concise evidence. Do not call a static mockup production-ready or present a screenshot as proof that an interaction works.
