@@ -1,4 +1,0 @@
-interface:
-  display_name: "Fix Bugs"
-  short_description: "Drain Wyatt Fix Bugs Todo and Backlog"
-  default_prompt: "Use $fix-bugs to inspect and clear every qualifying issue in the Wyatt Fix Bugs Linear view using the available execution tools and current model settings."

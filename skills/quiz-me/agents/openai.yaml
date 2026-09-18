@@ -1,4 +1,0 @@
-interface:
-  display_name: "Quiz Me"
-  short_description: "Iterative product planning interview"
-  default_prompt: "Use $quiz-me to turn my product idea into a thorough implementation plan."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Palmier Podcast Audit Pass"
-  short_description: "Run methodical podcast timeline QA"
-  default_prompt: "Use $palmier-podcast-audit-pass to verify a long Palmier podcast timeline in chunks and keep an audit log."

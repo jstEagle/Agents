@@ -1,4 +1,0 @@
-interface:
-  display_name: "Sentry CLI"
-  short_description: "Use OAuth Sentry CLI observability"
-  default_prompt: "Use $sentry-cli to inspect production Sentry issues and replays."

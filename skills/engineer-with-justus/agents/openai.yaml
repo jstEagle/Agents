@@ -1,4 +1,0 @@
-interface:
-  display_name: "Engineer with Justus"
-  short_description: "Apply Justus engineering judgment and delivery discipline"
-  default_prompt: "Use $engineer-with-justus to solve this engineering task with evidence-first diagnosis, minimal architecture, safe implementation, and end-to-end verification."

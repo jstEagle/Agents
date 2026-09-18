@@ -1,4 +1,0 @@
-interface:
-  display_name: "Fix Bug Worker"
-  short_description: "Fix one assigned Wyatt bug"
-  default_prompt: "Use $fix-bug-worker to fix one assigned Wyatt bug end to end."

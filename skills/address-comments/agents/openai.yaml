@@ -1,4 +1,0 @@
-interface:
-  display_name: "Address Comments"
-  short_description: "Resolve PR review comments end to end"
-  default_prompt: "Use $address-comments to resolve all outstanding review comments on this PR."

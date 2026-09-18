@@ -1,4 +1,0 @@
-interface:
-  display_name: "Improve SEO"
-  short_description: "Search, Google, and AI discoverability guidance"
-  default_prompt: "Use $improve-seo to audit and improve SEO, Google Search visibility, and AI discoverability for this project."

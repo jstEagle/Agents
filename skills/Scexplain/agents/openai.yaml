@@ -1,4 +1,0 @@
-interface:
-  display_name: "Scexplain"
-  short_description: "Explain Wyatt from repo truth"
-  default_prompt: "Use $Scexplain to explain how this Wyatt subsystem is supposed to work and where the current implementation diverges."

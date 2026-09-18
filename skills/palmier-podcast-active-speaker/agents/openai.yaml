@@ -1,4 +1,0 @@
-interface:
-  display_name: "Palmier Podcast Active Speaker"
-  short_description: "Fix podcast speaker-camera mismatches"
-  default_prompt: "Use $palmier-podcast-active-speaker to audit and fix a podcast section where the visible camera does not match the active speaker."
