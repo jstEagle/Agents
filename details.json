@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "title": "Agents",
+  "description": "A selected collection of personally maintained agent skills and adaptations for design, writing, research, and software-development workflows.",
+  "tags": [
+    "Agent Skills",
+    "Codex",
+    "Claude Code",
+    "Markdown"
+  ],
+  "featured": false,
+  "links": {
+    "repo": "https://github.com/jstEagle/Agents"
+  }
+}
