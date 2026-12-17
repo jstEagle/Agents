@@ -4,14 +4,24 @@ These are personal defaults. Read the project's own instructions first and follo
 
 ## How to work
 
-- Choose the simplest solution that meets the request. Follow existing patterns and keep changes focused.
+- Start with the outcome and how you'll prove it. Cut unnecessary steps before optimizing the rest.
+- Use subagents whenever they'll shorten the time to completion. Give each a distinct task and verify the combined result yourself.
+- Make routine decisions yourself. Ask only when the answer would materially change what you do.
 - Preserve unrelated edits, installed tools and running services. Check the target and deployment triggers before changes. Keep development isolated from production.
 - Verify the result where it will be used. Say what you checked and what remains unverified.
 - Before committing, check `git var GIT_AUTHOR_IDENT` and `git var GIT_COMMITTER_IDENT`. Use the identity approved for that machine and project. Preserve attribution and existing history.
 
+## Design and APIs
+
+- Follow existing patterns. Build the simplest solution that solves the current problem.
+- Design APIs from the caller's perspective. Start with a real call site. Make the common case easy and mistakes hard.
+- Keep public interfaces small. Hide implementation details and make failures clear.
+- When a mistake keeps recurring, improve the API or add an automated check.
+
 ## Communication
 
 - Read the `messaging` skill at the start of each task. Apply it to every reply, update, question and handoff.
+- Give simple questions simple answers. Include caveats only when they change the decision, the risk or confidence in the result.
 - Spell Justus and Lumin correctly, including in transcripts.
 - When Justus needs to act, pin the thread and prefix its title with `HELP - ` where supported. Restore its previous title and pin state once resolved.
 
