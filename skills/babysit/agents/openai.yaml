@@ -1,4 +1,0 @@
-interface:
-  display_name: "Babysit"
-  short_description: "Watch PR reviews until comments are handled."
-  default_prompt: "Use $babysit to watch this PR every 10 minutes for three cycles and resolve every review comment."

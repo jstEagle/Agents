@@ -1,40 +1,41 @@
 # Agents
 
-My personal and locally maintained agent skills for Codex, Claude Code, and other harnesses.
+My personal defaults for working across projects. [AGENTS.md](AGENTS.md) holds the shared rules. Repositories keep their own setup, architecture, testing and release instructions.
 
-## Included skills
-
-This repository contains **13 skills**. The table below lists only skills present in `skills/`.
-
-| Skill | Purpose |
+| Skill | When I use it |
 | --- | --- |
-| [babysit](skills/babysit/SKILL.md) | Monitor PR reviews and handle justified feedback. |
-| [brand](skills/brand/SKILL.md) | Define visual identity, typography, color, and design tokens. |
-| [design-taste](skills/design-taste/SKILL.md) | Guide UI and motion design. |
-| [domain-search](skills/domain-search/SKILL.md) | Check and rank domain availability and registrar prices. |
-| [find-ad-angles](skills/find-ad-angles/SKILL.md) | Research and compare distinct reasons to buy. |
-| [linkedin-posts](skills/linkedin-posts/SKILL.md) | Write LinkedIn posts and create supporting illustrations. |
-| [messaging](skills/messaging/SKILL.md) | Keep agent replies brief, clear, and casual. |
-| [prd](skills/prd/SKILL.md) | Create implementation-ready JSON PRDs for Ralph. |
-| [think-like-marc](skills/think-like-marc/SKILL.md) | Apply a source-backed Marc Andreessen analytical lens. |
-| [think-like-rory](skills/think-like-rory/SKILL.md) | Apply a Rory Sutherland-inspired behavioral lens. |
-| [write-ads](skills/write-ads/SKILL.md) | Write and refine complete ad copy and video scripts. |
-| [write-hooks](skills/write-hooks/SKILL.md) | Write and compare opening hooks and headlines. |
-| [write-like-justus](skills/write-like-justus/SKILL.md) | Write in Justus’s voice across messages and documents. |
+| [messaging](skills/messaging/SKILL.md) | Every conversation. Lead with the answer and make the next decision easy. |
+| [brand](skills/brand/SKILL.md) | Turn a visual identity into typography, colors, components and usable tokens. |
+| [in-your-own-words](skills/in-your-own-words/SKILL.md) | Check that the agent understands the problem before starting. |
+| [sharpen](skills/sharpen/SKILL.md) | Rewrite a prompt with expert methods and a way to verify the result. |
+| [reframe](skills/reframe/SKILL.md) | Find precise terms for an idea and rewrite it with verified examples. |
 
-## Structure and use
+The last three run on request. For example, use `$sharpen` in Codex, `/sharpen` in Claude Code or `/skill:sharpen` in Pi. They come from [Lauren Tan’s pstack](https://github.com/backnotprop/pstack/tree/6bece8d512647b86e9767a82d5ce79814c8fcd32/skills). Each includes its MIT license.
 
-Each skill lives in `skills/<skill-name>/SKILL.md`. Supporting references, scripts, agent metadata, and reusable assets stay alongside it. Copy or link the entire skill folder into your harness’s skill directory so those references remain available.
+## Install
 
-This is a selected collection of locally maintained skills, not a mirror of every local installation. Only the skills listed above belong in future repository syncs unless explicitly requested. The existing `design-taste` skill was retained because it has no current local counterpart. This collection includes personal adaptations of existing skills; it is not a claim of original authorship for every file.
+To share a single skill, copy its entire folder. To use my personal rules and all five skills, review the checkout and run these commands with Python 3.9 or later.
 
-Plugin packages, built-in system skills, third-party browser and Railway packages, Clerk skills, and skill-discovery tools are outside this collection. Local installations remain separate copies; syncing this repository does not rewrite harness settings or install tools, dependencies, or credentials.
+```sh
+git clone https://github.com/jstEagle/Agents.git ~/.local/share/justus-agents
+cd ~/.local/share/justus-agents
+python3 sync.py --check
+python3 sync.py
+```
 
-## Dependencies and known gaps
+The check lists changes and exits with status 1 when anything needs updating. For existing skills with the same names, preview with `python3 sync.py --check --adopt`. Use `python3 sync.py --adopt` to back them up and replace them with links. Backups stay under `~/.local/state/justus-agents/`.
 
-Some workflows need the named service, CLI, plugin, repository, or authorized account. Machine-specific paths in the original instructions may need adjusting on another computer. Source instructions are preserved rather than rewritten during a sync.
+The installer links skills from this checkout into `~/.agents/skills` and detected client directories. It refreshes a marked block of rules and messaging guidance in each client’s personal instructions. It supports Codex, Claude Code, Pi, Cursor, OpenCode, Copilot, Gemini, Antigravity and T3 Antigravity profiles. Keep local additions outside the markers. Project files and unrelated skills stay untouched.
 
-- `design-taste` references `references/motion.md` and `references/workflow.md`, which were already missing from its source. They have not been invented or recreated.
-- `messaging/scripts/sync_global.py` is an optional local installer that changes managed instruction sections in several harnesses. Review it before running it; copying the skill does not run it.
+## Make a change
 
-Dependencies, browser profiles, caches, environment files, credentials, and font binaries do not belong in a skill sync.
+Edit the checkout, run `python3 sync.py`, review the diff and commit the change. Skill links follow local edits immediately. After pushing, update each other machine from its clean checkout.
+
+```sh
+cd ~/.local/share/justus-agents
+git pull --ff-only
+python3 sync.py
+python3 sync.py --check
+```
+
+Run the same sync after adding an agent or reverting a commit. It removes obsolete links only when they point into this checkout. Start a fresh session if a client caches skills. Keep credentials, local paths and service configuration out of Git.

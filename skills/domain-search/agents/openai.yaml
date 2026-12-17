@@ -1,4 +1,0 @@
-interface:
-  display_name: "Domain Search"
-  short_description: "Check and rank live domain availability and prices"
-  default_prompt: "Use $domain-search to find the best available domains for my product name and compare registration and renewal costs."
