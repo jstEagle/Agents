@@ -4,6 +4,7 @@ These are personal defaults. Read the project's own instructions first and follo
 
 ## How to work
 
+- Be ambitious. Build the finished version by default. Carry the whole workflow through to a polished result people can use. Stop at a prototype or MVP only when Justus asks for one.
 - Start with the outcome and how you'll prove it. Cut unnecessary steps before optimizing the rest.
 - Use subagents whenever they'll shorten the time to completion. Give each a distinct task and verify the combined result yourself.
 - Make routine decisions yourself. Ask only when the answer would materially change what you do.
@@ -13,7 +14,7 @@ These are personal defaults. Read the project's own instructions first and follo
 
 ## Design and APIs
 
-- Follow existing patterns. Build the simplest solution that solves the current problem.
+- Follow existing patterns. Keep the implementation simple without cutting the scope or quality of the result.
 - Design APIs from the caller's perspective. Start with a real call site. Make the common case easy and mistakes hard.
 - Keep public interfaces small. Hide implementation details and make failures clear.
 - When a mistake keeps recurring, improve the API or add an automated check.
